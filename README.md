@@ -1,3 +1,3 @@
 ## This is project 1 readme
-### other section
+### my first section
 this section is done for question 3
